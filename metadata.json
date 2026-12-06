@@ -1,0 +1,6 @@
+{
+  "name": "Munshi",
+  "description": "Voice-first AI ledger agent for Pakistani kiryana shopkeepers to track udhaar, payments, and stock in Urdu, Roman Urdu, and Punjabi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
